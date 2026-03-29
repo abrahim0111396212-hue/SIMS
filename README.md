@@ -89,9 +89,7 @@ Backend آمن باستخدام Node.js، Express، وMongoDB، مع تشفير 
 
 ---
 
-📂 هيكل المشروع
-
-SIMS-App/ │ ├── backend/ │   ├── server.js │   ├── .env │   ├── package.json │   ├── models/ │   │   ├── User.js │   │   ├── Product.js │   │   └── Sale.js │   ├── routes/ │   │   ├── auth.js │   │   ├── dashboard.js │   │   ├── analytics.js │   │   └── advancedPrediction.js │   ├── controllers/ │   │   ├── dashboard.js │   │   ├── analytics.js │   │   └── advancedPrediction.js │   └── middleware/ │       └── auth.js │ ├── frontend/ │   ├── package.json │   ├── public/ │   │   └── index.html │   └── src/ │       ├── index.js │       ├── App.jsx │       ├── pages/ │       │   ├── Dashboard.jsx │       │   ├── Analytics.jsx │       │   └── SmartPrediction.jsx │       └── components/ │           └── Navbar.jsx │ ├── images/ │   ├── splash_screen.png │   ├── login_screen.png │   ├── dashboard.png │   ├── analytics.png │   └── smart_prediction.png
+📂 
 
 ⚙️ المتطلبات
 
